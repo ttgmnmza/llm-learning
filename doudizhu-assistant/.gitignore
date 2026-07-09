@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pth
+*.log
+build/
+dist/
+synthetic_hand.png
+test_recognizer.py
+.DS_Store
